@@ -140,6 +140,4 @@ Type 'exit' to quit.
 Goodbye, Sneha! 👋
 ```
 
----
 
-Would you like me to also **explain how TextBlob calculates sentiment under the hood** (polarity + subjectivity), or keep it at this simple level?

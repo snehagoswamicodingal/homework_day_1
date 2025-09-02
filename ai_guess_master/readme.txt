@@ -90,6 +90,4 @@ Sneha, highest number? 100
 * You guide it with **h (higher), l (lower), or c (correct)**.
 * It tells you how many attempts it took.
 
----
 
-Would you like me to also explain **why binary search makes it so fast** compared to random guessing?
