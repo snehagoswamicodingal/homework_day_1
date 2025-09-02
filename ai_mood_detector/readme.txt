@@ -1,3 +1,6 @@
+
+This Python program is a simple AI Mood Detector game that uses the TextBlob library to analyze the sentiment of sentences entered by the user. After greeting the player by name, it continuously asks them to type in any sentence. The program then calculates the sentiment polarity of the input: if the score is positive, it displays a happy message 😊, if negative, a sad message 😞, and if neutral, a neutral face 😐. The game keeps running until the user types "exit", at which point it politely says goodbye and ends.
+
 ### 1. **Importing the Library**
 pip install textblob
 ```python
