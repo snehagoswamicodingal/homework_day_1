@@ -1,8 +1,4 @@
-Got it 👍 Here’s a **brief explanation** of your **AI Number Guesser code**:
 
----
-Good morning!
-Today, I will be diving into Python and explaining a coding snippet of an AI Guess Master Game. I will be explaining the complete logic step by step, including how the game works, how the AI guesses numbers, and how user interaction is handled.
 This Python program is an AI Number Guesser game 🎮. In the game, the player first enters their name and chooses a range of numbers (lowest and highest). Then, the computer asks the player to secretly think of a number within that range. Using a binary search strategy, the AI tries to guess the number: it starts in the middle of the range and adjusts based on the player’s feedback. The player guides the AI by saying if the guess should be higher (h), lower (l), or if it’s correct (c). The AI keeps narrowing down the range until it finds the correct number, and it counts how many attempts it took. If the hints don’t match up logically (for example, the number can’t exist in the given range anymore), the game alerts the player that something went wrong.
 
 ### 🔹 What the program does:
